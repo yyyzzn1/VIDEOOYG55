@@ -1,0 +1,8 @@
+{
+  "name": "Copy of TubeRefine AI",
+  "description": "منصة ذكية مدعومة بالذكاء الاصطناعي لتحسين فيديوهات اليوتيوب، وإضافة لمسات إبداعية، وتنفيذ طلبات التعديل بدقة عالية.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
